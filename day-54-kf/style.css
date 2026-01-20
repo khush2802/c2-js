@@ -1,0 +1,59 @@
+*{
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+}
+html,body{
+     height: 100%;
+     width: 100%;/* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+     background-color: black;
+}
+
+/* @keyframes boxx{
+     0%{
+          border-color: gold;
+          background: crimson;
+          transform: translateX(0px);
+     }
+     50%{
+          border-color: crimson;
+          background: gold;
+     }
+     100%{
+          border-color: green;
+          background: blueviolet;
+          border-radius: 70px;
+          transform: translateX(800px);
+     }
+} */
+
+@property --border-color {
+     syntax: '<color>';
+     inherits: false;
+     initial-value: rgb(255, 0, 187);
+}
+
+@keyframes boxx{
+     0%{
+          --border-color: rgb(55, 42, 86);
+          background: crimson;
+          transform: translateX(0px);
+     }
+     50%{
+          --border-color: crimson;
+          background: gold;
+     }
+     100%{
+          --border-color: green;
+          background: blueviolet;
+          border-radius: 70px;
+          transform: translateX(800px);
+     }
+}
+.box{
+     height: 100px;
+     width: 200px;
+     border: solid 5px var(--border-color);
+     animation: boxx 9s infinite;
+     /* background-color: var(--border-color); */
+}
