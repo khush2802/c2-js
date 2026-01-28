@@ -1,0 +1,56 @@
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+   }
+   
+   body {
+     overflow: hidden;
+     font-family: Arial, sans-serif;
+   }
+   
+   #canvas {
+     width: 100vw;
+     height: 100vh;
+     display: block;
+     background: #1f2933;
+     cursor: crosshair;
+   }
+   
+   #hint {
+     position: fixed;
+     top: 12px;
+     left: 12px;
+     background: black;
+     color: white;
+     padding: 6px 10px;
+     border-radius: 4px;
+     font-size: 14px;
+     z-index: 10;
+   }
+   
+   #controls {
+     position: fixed;
+     top: 12px;
+     right: 12px;
+     background: black;
+     color: white;
+     padding: 10px;
+     border-radius: 6px;
+     font-size: 14px;
+     display: flex;
+     gap: 10px;
+     align-items: center;
+     z-index: 10;
+   }
+   
+   #controls label {
+     display: flex;
+     gap: 6px;
+     align-items: center;
+   }
+   
+   #controls input {
+     cursor: pointer;
+   }
+   
