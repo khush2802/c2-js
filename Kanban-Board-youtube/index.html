@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+     <link rel="stylesheet" href="style.css">
+     <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+</head>
+<body>
+
+     <main>
+          <nav>
+               <div class="left">Kanban</div>
+               <div class="right">
+                    <Button id="toggle-modal">Add New Task</Button>
+               </div>
+          </nav>
+          <section>
+               <div class="task-col" id="todo">
+                    <div class="heading">
+                         <div class="left">To Do</div>
+                    <div class="right">Count</div>
+                    </div>
+                    
+               </div>
+               <div class="task-col" id="progress">
+                    <div class="heading">
+                         <div class="left">In Progress</div>
+                    <div class="right">Count</div>
+                    </div>
+               </div>
+               <div class="task-col" id="done">
+                    <div class="heading">
+                         <div class="left">Done</div>
+                    <div class="right">Count</div>
+                    </div>
+               </div>
+          </section>
+     </main>
+
+     <div class="modal add-new-task">
+          <div class="bg"></div>
+          <div class="center">
+               <input
+          type="text"
+          id="task-title-input"
+          placeholder="Task Title"
+          />
+
+          <textarea
+          id="task-desc-input"
+           placeholder="Task Description"
+           ></textarea> 
+
+          <button class="add-task-btn" id="add-new-task">Add Task</button>
+          </div>
+          
+     </div>
+     
+     <script src="script.js"></script>
+</body>
+</html>
