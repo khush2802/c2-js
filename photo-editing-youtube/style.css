@@ -217,3 +217,64 @@ pointer-events: none;
 
 
 
+@media (max-width: 768px) {
+
+     main section{
+          flex-direction: column;
+          padding: var(--padding-md);
+     }
+
+     main section .left,
+     main section .right{
+          width: 100%;
+     }
+
+     /* Stack top controls */
+     main section .top{
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: var(--gutter-md);
+     }
+
+     .btn{
+          width: 100%;
+          text-align: center;
+     }
+
+     /* Bottom preview box height auto */
+     main section .bottom{
+          aspect-ratio: auto;
+          padding: var(--padding-lg);
+     }
+
+     /* Filters spacing smaller */
+     .right{
+          padding: var(--padding-md);
+     }
+
+     /* Color grading responsive */
+     .left .color-grading{
+          padding: var(--padding-md);
+     }
+
+     .left .color-grading .grading-wheels{
+          flex-wrap: wrap;
+          gap: var(--gutter-lg);
+          justify-content: center;
+     }
+
+     /* Smaller wheels for phones */
+     .wheel{
+          width: 90px;
+     }
+
+     .wheel canvas{
+          width: 90px;
+          height: 90px;
+     }
+
+     .wheel p{
+          font-size: var(--font-size-sm);
+     }
+
+}
